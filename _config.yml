@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Marie Kaul"
 title_separator          : "-"
 name                     : &name "Marie Kaul"
-description              : &description "PhD Student in Economics, Stockholm University"
+description              : &description "PhD Student in Economics, IIES, Stockholm University"
 url                      : https://marie-kaul.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -32,9 +32,9 @@ author:
   pronouns         : "she/her"  
   bio              : "PhD Student in Economics"
   location         : #"Stockholm"
-  employer         : "Stockholm University"
+  employer         : "IIES, Stockholm University"
   uri              : # URL
-  email            : "marie.kaul@su.se" 
+  email            : "marie.kaul@iies.su.se" 
 
   # Academic websites
   academia         : # URL

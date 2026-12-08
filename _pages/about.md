@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Hi!"
+title: "Hej!"
 excerpt: "About me"
 #author_profile: true
 redirect_from: 
@@ -8,13 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a second-year PhD in the Department of Economics at Stockholm University. 
+I am a third-year PhD at the Institute for International Economic Studies (IIES) at Stockholm University. 
 
 My research interests include urban, gender, and public economics. 
 
 I previously worked as a predoctoral research fellow at the Stanford Institute for Economic Policy Research (SIEPR) with Professor Rebecca Diamond. Before this, I earned the Master of Philosophy in Economics from the University of Oxford, and a BA in Economics from the University of Manchester. 
 
-Feel free to reach out at marie.kaul@su.se!
+Feel free to reach out at marie.kaul@iies.su.se!
 
 ## News
 
