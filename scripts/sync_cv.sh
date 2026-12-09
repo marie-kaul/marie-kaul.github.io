@@ -21,3 +21,10 @@ else
   cp "$cv_dir/$latest" "$target"
   echo "sync_cv: copied $latest -> files/mariekaul_cv.pdf"
 fi
+
+# Version tag on the CV page links (?v=YYMM) so browsers fetch the new PDF
+# instead of a cached copy of the old one.
+version="${latest#cv}"; version="${version%.pdf}"
+sed -i.bak -E "s#/files/mariekaul_cv\.pdf(\?v=[0-9]+)?\"#/files/mariekaul_cv.pdf?v=$version\"#g" \
+  "$repo_dir/_pages/cv.md" && rm -f "$repo_dir/_pages/cv.md.bak"
+echo "sync_cv: _pages/cv.md links to ?v=$version"
